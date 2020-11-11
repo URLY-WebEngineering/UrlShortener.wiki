@@ -16,4 +16,11 @@ The rule added forces the pull request to be reviewed by another developer, the 
 We use [travis-ci.com](https://travis-ci.com/) as the tool for CI (Continuous Integration).
 We have added the plugin to [sonarcloud](https://sonarcloud.io/) for Code Analysis and Test Coverage.
 
+\#TODO: explain how it has been added (test, jacoco, sonarqube, travis/sonarcloud)
+
 In addition, to ensure a consistent code style across all the project, we have decided to use the [Google Java Format](https://github.com/google/google-java-format) using the following Gradle Plugin: [sherter/google-java-format-gradle-plugin](https://github.com/sherter/google-java-format-gradle-plugin)
+
+# API Documentation
+For documenting the API of the backend, we will follow the [Open API](https://swagger.io/specification/) using the [springfox.io](https://springfox.github.io/springfox/) library.
+
+\#TODO: explain how it has been added.
