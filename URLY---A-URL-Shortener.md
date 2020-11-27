@@ -21,6 +21,10 @@ We have added the plugin to [sonarcloud](https://sonarcloud.io/) for Code Analys
 In addition, to ensure a consistent code style across all the project, we have decided to use the [Google Java Format](https://github.com/google/google-java-format) using the following Gradle Plugin: [sherter/google-java-format-gradle-plugin](https://github.com/sherter/google-java-format-gradle-plugin)
 
 # API Documentation
-For documenting the API of the backend, we will follow the [Open API](https://swagger.io/specification/) using the [springfox.io](https://springfox.github.io/springfox/) library.
+For documenting the API of the backend, we will follow the [Open API](https://swagger.io/specification/) using the [Springdoc](https://springdoc.org/) library.
+
+Every controller MUST be documented with at least the following information:
+- `@Operation(summary = "...")` and the description must start with a verb in 3rd person (e.g. Redirects the shortened URL identified by id to the original URL).
+- 
 
 \#TODO: explain how it has been added.
