@@ -30,3 +30,4 @@ Every controller MUST be documented with at least the following information:
 For more information, see:
 - [Baeldung: Documenting a Spring REST API: Using OpenAPI3.0](https://www.baeldung.com/spring-rest-openapi-documentation)
 - [Springdoc: Other Resources](https://springdoc.org/#other-resources)
+- For inspiration about how to describe a controller, see https://dev.bitly.com/api-reference
