@@ -25,7 +25,7 @@ For documenting the API of the backend, we will follow the [Open API](https://sw
 
 Every controller MUST be documented with at least the following information:
 - `@Operation(summary = "...")` and the description must start with a verb in 3rd person (e.g. Redirects the shortened URL identified by id to the original URL).
-- `@ApiResponses(value = {@ApiResponse(responseCode = "XXX", description = "...", content = @Content(...)), ...}).
+- `@ApiResponses(value = {@ApiResponse(responseCode = "XXX", description = "...", content = @Content(...)), ...})`.
 
 For more information, see:
 - [Baeldung: Documenting a Spring REST API: Using OpenAPI3.0](https://www.baeldung.com/spring-rest-openapi-documentation)
